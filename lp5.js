@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
   button.addEventListener("click", () => {
     const phoneNumber = "918794212770"; // <-- CHANGE THIS NUMBER
 
-    const message = "Yes";
+    const message = "Yes, I'd love to go on a coffee date with you!";
 
     const encodedMessage = encodeURIComponent(message);
 
